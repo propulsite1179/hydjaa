@@ -1,0 +1,6 @@
+# Références de travail (vidéos analysées + planches) — pas dans le site
+google_drive/
+analysis/
+node_modules/
+npm-debug.log*
+.DS_Store
